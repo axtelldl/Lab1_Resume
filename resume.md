@@ -21,7 +21,8 @@
 ### * Public Relations, Alternative Service Experience Exec Board, Appalachian State University (August 2022 – May 2023)
 ### * Native Gardening Club (January 2025- Present)
 
-<img src="/img/logo.png" width="100"/>
+<img src="img/logo.png" width="100"/>
 
-<img src="/img/Applogo.png"/>
+<img src="img/Applogo.png"/>
+
 
