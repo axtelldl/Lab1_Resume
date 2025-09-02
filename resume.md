@@ -5,7 +5,7 @@
 ### Highly reliable and detail-oriented worker with a strong work ethic and a proven record of success in fast-paced environments. Known for attention to detail and ability to work efficiently under pressure. 
 
 ## **Education**
-### **Bachalors of Arts and Sciences** Biology # , December 2025, Appalachian State Universty Boone, NC, USA
+### **Bachelor of Arts and Sciences** Biology, December 2025, Appalachian State University, Boone, NC, USA
 
 
 ## **Professional Work Experience**
@@ -24,3 +24,4 @@
 <img src="/img/logo.png" width="100"/>
 
 <img src="/img/Applogo.png"/>
+
